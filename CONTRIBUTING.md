@@ -20,7 +20,7 @@ There are several ways you can contribute to **IronGuard**:
    Clone your fork to your local machine:
    ```bash
    git clone https://github.com/ImagineForgee/IronGuard.git
-```
+   ```
 
 3. **Create a New Branch**  
     Create a new branch to work on your changes:
