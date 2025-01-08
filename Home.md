@@ -17,16 +17,16 @@ IronGuard is a server management platform that runs in the browser, leveraging W
 ## Table of Contents
 
 - Installation – The installation steps are included in the [readme](readme.md).
-- [Three-Way Handshake](Three-Way-Handshake-WebSockets.md) – Understand the WebSocket handshake process for secure communication.
-- [REST API Guide](Three-Way-Handshake-REST-API.md) – Learn how to interact with IronGuard using the REST API.
-- [WebSocket Payloads](WebSocket-Payload-Structure.md) – Explore the structure of messages exchanged over WebSocket.
-- [REST API Payloads](REST-API-Payload-Structure.md) – Detailed description of REST API requests and responses.
-- [Authentication](Token-Based-Authentication.md) – Implement token-based authentication with IronGuard.
-- [Security](Mutual-TLS-mTLS.md) – Setup Mutual TLS for encrypted communication.
-- [Rate Limiting](Rate-Limiting-Throttling.md) – Protect your server with rate limiting and throttling.
-- [HMAC Handshake](Three-Way-Handshake-HMAC.md) – Secure the handshake with HMAC (Hash-based Message Authentication Code).
-- [Short-Lived Tokens](Short-Lived-Tokens-Refresh.md) – Handle short-lived tokens with refresh mechanisms.
-- [Replay Attack Protection](Replay-Attack-Protection.md) – Prevent replay attacks with unique nonces.
+- [Three-Way Handshake](Three-Way-Handshake-WebSockets) – Understand the WebSocket handshake process for secure communication.
+- [REST API Guide](Three-Way-Handshake-REST-API) – Learn how to interact with IronGuard using the REST API.
+- [WebSocket Payloads](WebSocket-Payload-Structure) – Explore the structure of messages exchanged over WebSocket.
+- [REST API Payloads](REST-API-Payload-Structure) – Detailed description of REST API requests and responses.
+- [Authentication](Token-Based-Authentication) – Implement token-based authentication with IronGuard.
+- [Security](Mutual-TLS-mTLS) – Setup Mutual TLS for encrypted communication.
+- [Rate Limiting](Rate-Limiting-Throttling) – Protect your server with rate limiting and throttling.
+- [HMAC Handshake](Three-Way-Handshake-HMAC) – Secure the handshake with HMAC (Hash-based Message Authentication Code).
+- [Short-Lived Tokens](Short-Lived-Tokens-Refresh) – Handle short-lived tokens with refresh mechanisms.
+- [Replay Attack Protection](Replay-Attack-Protection) – Prevent replay attacks with unique nonces.
 
 ## Getting Started
 
