@@ -64,7 +64,7 @@ Before submitting a pull request, please check the [open issues](https://github.
 
 ## License
 
-By contributing to **IronGuard**, you agree that your contributions will be licensed under the project's [MIT License](https://chatgpt.com/c/LICENSE).
+By contributing to **IronGuard**, you agree that your contributions will be licensed under the project's [MIT License](https://github.com/ImagineForgee/IronGuard?tab=MIT-1-ov-file).
 
 Thank you for helping to improve **IronGuard**!
 
