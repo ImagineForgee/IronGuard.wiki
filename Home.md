@@ -50,7 +50,7 @@ If you encounter any issues or have questions, feel free to reach out to the com
 
 ## License
 
-IronGuard is open-source software licensed under the MIT License. See the [LICENSE](https://chatgpt.com/c/LICENSE) file for more details.
+IronGuard is open-source software licensed under the MIT License. See the [LICENSE](https://github.com/ImagineForgee/IronGuard?tab=MIT-1-ov-file) file for more details.
 
 ---
 
