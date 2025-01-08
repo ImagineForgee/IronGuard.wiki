@@ -5,7 +5,7 @@ Welcome to the IronGuard wiki! This repository is designed to provide detailed d
 IronGuard is a server management platform that runs in the browser, leveraging WebSockets for real-time communication. It features a three-way handshake for establishing secure connections, supports plugin-based extensions, and includes a custom dashboard for monitoring and controlling server metrics through Prometheus.
 
 > [!NOTE]
-    > IronGuard is still in development thus some "Key Features" have not been implemented yet.
+> IronGuard is still in development thus some "Key Features" have not been implemented yet.
 
 ### Key Features:
 - **Central Service**: Manages multiple sub-servers in a unified environment.
