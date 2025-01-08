@@ -1,4 +1,4 @@
-### **Three-Way Handshake WebSockets**
+### **Three-Way Handshake for WebSockets**
 
 **Steps**:
 
